@@ -5,11 +5,11 @@ A responsive multi-page agency website built with semantic HTML, modern CSS and 
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](index.html)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](styles/)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111)](scripts/main.js)
-[![GitHub Pages](https://img.shields.io/badge/Demo-GitHub%20Pages-222?style=flat-square&logo=github)](https://pierrelaguerre.github.io/circle-agency-website/)
+[![GitHub Pages](https://img.shields.io/badge/Demo-GitHub%20Pages-222?style=flat-square&logo=github)](https://pierrelaguerre.github.io/mid-project/)
 
 ## Live Demo
 
-[View the website on GitHub Pages](https://pierrelaguerre.github.io/circle-agency-website/)
+[View the website on GitHub Pages](https://pierrelaguerre.github.io/mid-project/)
 
 ## Preview
 
@@ -45,7 +45,7 @@ No frameworks, external libraries or build tools are required.
 ## Project Structure
 
 ```text
-circle-agency-website/
+mid-project/
 |-- images/
 |-- scripts/
 |   `-- main.js
@@ -66,8 +66,8 @@ circle-agency-website/
 Clone the repository and open `index.html` directly in a browser:
 
 ```bash
-git clone https://github.com/PierreLaGuerre/circle-agency-website.git
-cd circle-agency-website
+git clone https://github.com/PierreLaGuerre/mid-project.git
+cd mid-project
 ```
 
 For a local HTTP server, you can also run:
