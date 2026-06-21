@@ -1,62 +1,89 @@
-# 🌐 Circle Landing Page — IronHack Frontend Bootcamp Mid Project
+# Circle Agency Website
 
-Este proyecto fue desarrollado como parte de una **prueba práctica intermedia** durante el bootcamp de **Desarrollo Frontend en IronHack**. El objetivo era construir una landing page desde cero con HTML, CSS y JavaScript moderno, aplicando diseño responsive, validación de formularios y consumo de una **API externa real**.
+A responsive multi-page agency website built with semantic HTML, modern CSS and vanilla JavaScript.
 
----
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](index.html)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](styles/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111)](scripts/main.js)
+[![GitHub Pages](https://img.shields.io/badge/Demo-GitHub%20Pages-222?style=flat-square&logo=github)](https://pierrelaguerre.github.io/circle-agency-website/)
 
-## 🚀 Tecnologías utilizadas
+## Live Demo
 
-- HTML5  
-- CSS3   
-- JavaScript (ES6)  
-- Fetch API  
-- Responsive Design (media queries)  
-- The Rick and Morty API – https://rickandmortyapi.com/
+[View the website on GitHub Pages](https://pierrelaguerre.github.io/circle-agency-website/)
 
----
+## Preview
 
-## 🧠 Funcionalidades implementadas
+| Desktop | Mobile |
+|---|---|
+| ![Circle Agency desktop home page](docs/screenshots/desktop-home.png) | ![Circle Agency mobile home page](docs/screenshots/mobile-home.png) |
 
-- **Diseño visual completo y personalizado**, sin uso de frameworks  
-- **Responsive design** para adaptarse a distintos dispositivos (desktop/tablet/móvil)  
-- **Consumo de API externa** con `fetch()` para mostrar personajes dinámicamente  
-- **Validación de email** en formulario de newsletter con expresiones regulares  
-- Estructura modular con múltiples secciones: hero, proyectos, servicios, testimonios, contacto, etc.
+## About The Project
 
----
+This individual project was completed during the Ironhack Frontend Development Bootcamp. The goal was to implement a supplied agency design brief from scratch while practicing responsive layouts, multi-page navigation, DOM interactions and client-side form validation.
 
-## 📸 Capturas
+The original visual direction and assets were preserved. The implementation was later refactored to improve semantic HTML, accessibility, responsive behavior and code maintainability without introducing a framework or build step.
 
-![imagen](https://github.com/user-attachments/assets/dcca13b3-88aa-4a13-bd98-bcf9f26187dc)
+## Features
 
----
+- Responsive home, project detail and contact pages.
+- Reusable project and service card components in CSS.
+- Mobile navigation with keyboard and ARIA support.
+- Local project data rendered from URL parameters with vanilla JavaScript.
+- Newsletter and contact form validation with accessible status messages.
+- Fluid layouts for mobile, tablet and desktop viewports.
+- Visible focus states and semantic page landmarks.
 
-## 🛠️ Cómo ejecutar el proyecto
+## Tech Stack
 
-1. Clona este repositorio:
+- HTML5
+- CSS3 with custom properties, Grid and Flexbox
+- Vanilla JavaScript (ES6+)
+- GitHub Pages
 
-git clone https://github.com/PierreLaGuerre/mid-project.git
+No frameworks, external libraries or build tools are required.
 
-Abre el archivo index.html en tu navegador
+## Project Structure
 
----
+```text
+circle-agency-website/
+|-- images/
+|-- scripts/
+|   `-- main.js
+|-- styles/
+|   |-- tokens.css
+|   |-- base.css
+|   |-- components.css
+|   `-- pages.css
+|-- docs/
+|   `-- screenshots/
+|-- index.html
+|-- project.html
+`-- contact-us.html
+```
 
-📡 API utilizada
+## Run Locally
 
-Este proyecto consume datos en tiempo real de la Rick and Morty API, una API REST gratuita de uso público:
+Clone the repository and open `index.html` directly in a browser:
 
-    URL base: https://rickandmortyapi.com/api/character
+```bash
+git clone https://github.com/PierreLaGuerre/circle-agency-website.git
+cd circle-agency-website
+```
 
-    Se accede a nombre, imagen y especie de personajes para renderizarlos dinámicamente en tarjetas
+For a local HTTP server, you can also run:
 
-💬 Sobre el proyecto
+```bash
+npx serve .
+```
 
-Este proyecto fue evaluado dentro del programa oficial del bootcamp IronHack, centrado en fundamentos de desarrollo web moderno. Todo el código fue desarrollado individualmente como prueba de dominio en:
+## What I Practiced
 
-    Maquetación desde cero
+- Translating a design brief into responsive HTML and CSS.
+- Building reusable visual patterns without a CSS framework.
+- Progressive enhancement with guarded JavaScript initializers.
+- Accessible navigation and form feedback.
+- Refactoring repeated styles into a maintainable architecture.
 
-    CSS a nivel profesional
+## Notes
 
-    Programación JavaScript aplicada al DOM
-
-    Integración con APIs públicas
+The contact and newsletter forms are frontend demonstrations. They validate input locally and do not send data to a backend service.

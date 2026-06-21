@@ -1,0 +1,286 @@
+.hero {
+  padding-top: clamp(2.5rem, 7vw, 5rem);
+}
+
+.hero__grid {
+  display: grid;
+  gap: 3rem;
+  align-items: center;
+}
+
+.hero__description {
+  max-width: 34rem;
+  margin-bottom: 2rem;
+  color: var(--color-muted);
+  font-size: 1.125rem;
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.hero__visual {
+  position: relative;
+  width: min(100%, 35rem);
+  margin-inline: auto;
+}
+
+.hero__image {
+  width: 100%;
+}
+
+.hero__card {
+  position: absolute;
+  display: none;
+  width: 43%;
+}
+
+.hero__card--top {
+  top: 2%;
+  left: -12%;
+}
+
+.hero__card--bottom {
+  right: 0;
+  bottom: -2%;
+}
+
+.client-logos {
+  padding-block: 2.5rem clamp(4rem, 10vw, 7.5rem);
+}
+
+.client-logos__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 2.5rem 3rem;
+}
+
+.client-logos img {
+  width: 7rem;
+  max-height: 2.25rem;
+  margin-inline: auto;
+  filter: grayscale(1);
+  opacity: 0.75;
+}
+
+.projects {
+  scroll-margin-top: 2rem;
+}
+
+.testimonial {
+  padding-inline: 1rem;
+}
+
+.testimonial__panel {
+  position: relative;
+  min-height: 31rem;
+  padding: 4rem 1.5rem;
+  overflow: hidden;
+  background: var(--color-ink) url("../images/orbit.png") center / cover no-repeat;
+  color: var(--color-surface);
+  text-align: center;
+}
+
+.testimonial__content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  max-width: 45rem;
+  min-height: 23rem;
+  margin-inline: auto;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.testimonial blockquote {
+  margin-bottom: 2.5rem;
+  color: var(--color-accent);
+  font-size: clamp(1.25rem, 4vw, 1.5rem);
+  font-weight: 600;
+}
+
+.testimonial__client {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-align: left;
+}
+
+.testimonial__client img {
+  width: 3.25rem;
+  height: 3.25rem;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.testimonial__client p {
+  margin: 0;
+}
+
+.testimonial__name {
+  color: var(--color-info);
+}
+
+.testimonial__company {
+  font-size: 0.825rem;
+}
+
+.testimonial__emoji {
+  position: absolute;
+  display: none;
+  width: 7.5rem;
+}
+
+.testimonial__emoji--one { top: 3rem; left: 6%; }
+.testimonial__emoji--two { top: 3rem; right: 6%; }
+.testimonial__emoji--three { bottom: 3rem; left: 6%; }
+.testimonial__emoji--four { right: 6%; bottom: 3rem; }
+
+.services {
+  scroll-margin-top: 2rem;
+}
+
+.project-detail {
+  padding-top: clamp(2rem, 6vw, 4rem);
+}
+
+.project-detail__header {
+  display: grid;
+  gap: 1rem;
+  margin-bottom: 3rem;
+}
+
+.project-detail__header h1 {
+  margin-bottom: 0.75rem;
+}
+
+.project-detail__category,
+.project-detail__date,
+.project-detail__copy {
+  color: var(--color-muted);
+  font-size: 1.125rem;
+}
+
+.project-detail__date {
+  align-self: end;
+}
+
+.project-detail__image {
+  width: 100%;
+  max-height: 34rem;
+  object-fit: cover;
+}
+
+.project-detail__copy {
+  max-width: 56rem;
+  margin-top: 3rem;
+  line-height: 1.75;
+}
+
+.contact__inner {
+  display: grid;
+  gap: clamp(3rem, 8vw, 6rem);
+}
+
+.contact__intro p:last-child {
+  max-width: 34rem;
+  color: var(--color-muted);
+  font-size: 1.125rem;
+}
+
+.contact-form {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.form-field {
+  min-width: 0;
+}
+
+.form-field label {
+  display: inline-block;
+  margin-bottom: 0.5rem;
+  color: var(--color-muted);
+  font-weight: 600;
+}
+
+.contact-form input,
+.contact-form textarea {
+  min-height: 4.5rem;
+  padding: 1rem 1.25rem;
+  background: rgb(107 112 141 / 10%);
+}
+
+.contact-form textarea {
+  min-height: 12.5rem;
+  resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus,
+.newsletter-form input:focus {
+  border-color: var(--color-primary);
+  outline: 0.15rem solid rgb(7 42 200 / 18%);
+}
+
+@media (min-width: 36rem) {
+  .client-logos__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .client-logos img:last-child {
+    grid-column: 2;
+  }
+
+  .hero__card {
+    display: block;
+  }
+}
+
+@media (min-width: 48rem) {
+  .hero__grid {
+    grid-template-columns: minmax(0, 1fr) minmax(20rem, 1fr);
+  }
+
+  .hero__content {
+    position: relative;
+    z-index: 2;
+  }
+
+  .client-logos__grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+
+  .client-logos img:last-child {
+    grid-column: auto;
+  }
+
+  .testimonial__emoji {
+    display: block;
+  }
+
+  .project-detail__header {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: end;
+  }
+
+  .contact-form {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .form-field--full {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 64rem) {
+  .contact__inner {
+    grid-template-columns: 0.8fr 1.2fr;
+    align-items: start;
+  }
+}
