@@ -9,7 +9,7 @@ A responsive multi-page agency website built with semantic HTML, modern CSS and 
 
 ## Live Demo
 
-[View the website on GitHub Pages](https://pierrelaguerre.github.io/mid-project/)
+[View the website on GitHub Pages](https://pierrelaguerre.github.io/circle-agency-website)
 
 ## Preview
 
