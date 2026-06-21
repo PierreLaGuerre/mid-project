@@ -5,6 +5,11 @@ A responsive multi-page agency website built with semantic HTML, modern CSS and 
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](index.html)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](styles/)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111)](scripts/main.js)
+[![GitHub Pages](https://img.shields.io/badge/Demo-GitHub%20Pages-222?style=flat-square&logo=github)](https://pierrelaguerre.github.io/mid-project/)
+
+## Live Demo
+
+[View the website on GitHub Pages](https://pierrelaguerre.github.io/mid-project/)
 
 ## Preview
 
@@ -33,6 +38,7 @@ The original visual direction and assets were preserved. The implementation was 
 - HTML5
 - CSS3 with custom properties, Grid and Flexbox
 - Vanilla JavaScript (ES6+)
+- GitHub Pages
 
 No frameworks, external libraries or build tools are required.
 
